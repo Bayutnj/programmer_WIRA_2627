@@ -17,9 +17,7 @@ public class DB {
 
     public DB() {}
 
-    public void init(Hardware hw) {
-        this.hardware = hw;
-    }
+    public void init(Hardware hw, Pose start) { this.hardware = hw; hardware.follower.setPose(start); }
     public void setGX(double x) { this.gX = x; }
     public void setGY(double y) { this.gY = y; }
     public void setGR(double r) { this.gR = r; }

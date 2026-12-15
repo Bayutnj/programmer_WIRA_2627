@@ -1,16 +1,26 @@
 package org.firstinspires.ftc.teamcode.OpMode.Teleop;
 
+import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
+
 import org.firstinspires.ftc.teamcode.OpMode.AmbatambasOpMode;
 
+@TeleOp
 public class BLUE extends AmbatambasOpMode {
-
-    @Override
-    public void onstart() {
-        super.onstart();
-    }
 
     @Override
     public void oninit() {
         super.oninit();
+    }
+
+    @Override
+    public void onstart() {
+        bot.drive.setGY(-gamepad1.left_stick_y);
+        bot.drive.setGX(gamepad1.left_stick_x * 0.8);
+        bot.drive.setGR(gamepad1.right_stick_x);
+    }
+
+    @Override
+    public void onupdate() {
+        super.onupdate();
     }
 }

@@ -1,6 +1,5 @@
 package org.firstinspires.ftc.teamcode;
 
-import com.pedropathing.follower.Follower;
 import com.pedropathing.math.Pose;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
@@ -14,7 +13,7 @@ public class Ambatambas {
 
     public Ambatambas(HardwareMap map) {
         this.map = map;
-        this.ware = new Hardware(map, null);
+        this.ware = new Hardware(map);
         this.drive = new DB();
     }
 

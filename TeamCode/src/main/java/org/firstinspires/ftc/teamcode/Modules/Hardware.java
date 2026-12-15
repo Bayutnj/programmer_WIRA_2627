@@ -15,9 +15,9 @@ public class Hardware {
     public DcMotorEx intake;
     public CRServo transfer;
 
-    public Hardware(HardwareMap map, Follower follower) {
-        this.follower = follower;
-
+    public Hardware(HardwareMap map) {
+        follower = Constants.create();
+        
         shooter = map.get(DcMotorEx.class, "shooter");
         shooter.setDirection(DcMotorSimple.Direction.REVERSE); // TODO: Set The Direction
         shooter.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);

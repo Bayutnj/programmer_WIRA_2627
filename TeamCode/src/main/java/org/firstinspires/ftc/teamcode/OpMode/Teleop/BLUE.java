@@ -21,6 +21,6 @@ public class BLUE extends AmbatambasOpMode {
 
     @Override
     public void onupdate() {
-        super.onupdate();
+        bot.drive.update();
     }
 }

@@ -22,5 +22,8 @@ public class BLUE extends AmbatambasOpMode {
     @Override
     public void onupdate() {
         bot.drive.update();
+
+        if (gamepad1.left_trigger > 0.1) { bot.ih.setfwd(); } else if (gamepad1.left_bumper) { bot.ih.setrvs();} else { bot.ih.setmoh(); }
+
     }
 }

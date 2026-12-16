@@ -13,7 +13,6 @@ public class Shooter {
     public Shooter() {}
     public void init(Hardware hw) {
         this.hw = hw;
-        hw.shooter.setPIDFCoefficients(DcMotor.RunMode.RUN_USING_ENCODER, new PIDFCoefficients(1, 0, 0, 1));
     }
 
     public void toggleActive() {

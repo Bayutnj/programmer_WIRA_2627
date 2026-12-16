@@ -1,9 +1,12 @@
 package org.firstinspires.ftc.teamcode.Utils;
 
+import com.bylazar.configurables.annotations.Configurable;
+
 import org.firstinspires.ftc.teamcode.Modules.Hardware;
 
+@Configurable
 public class VoltageCompensation {
-    private final double nominalVolt = 13.0;
+    public static double nominalVolt = 13.0; // editable live from Panels
 
     public double calculate(double p) {
         if (Hardware.useVoltageCompensate && Hardware.voltageSensor != null) {

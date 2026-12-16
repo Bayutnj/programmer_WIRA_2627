@@ -1,5 +1,6 @@
 package org.firstinspires.ftc.teamcode.Modules.Drivebase;
 
+import com.bylazar.configurables.annotations.Configurable;
 import com.pedropathing.drivetrain.DrivePowers;
 import com.pedropathing.follower.ManualDrive;
 import com.pedropathing.math.Pose;
@@ -7,8 +8,9 @@ import com.pedropathing.math.Pose;
 import org.firstinspires.ftc.teamcode.Modules.Hardware;
 import org.firstinspires.ftc.teamcode.Utils.Matematika;
 
+@Configurable
 public class DB {
-    private static final double TURN_GAIN = 0.04;
+    public static double TURN_GAIN = 0.04; // editable live from Panels
 
     public Hardware hardware;
     public boolean hTwActive = false;

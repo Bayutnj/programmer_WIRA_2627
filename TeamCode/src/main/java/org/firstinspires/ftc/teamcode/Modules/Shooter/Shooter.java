@@ -1,15 +1,17 @@
 package org.firstinspires.ftc.teamcode.Modules.Shooter;
 
+import com.bylazar.configurables.annotations.Configurable;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.PIDFCoefficients;
 
 import org.firstinspires.ftc.teamcode.Modules.Hardware;
 
+@Configurable
 public class Shooter {
     Hardware hw;
     private double target = 0.0;
     private boolean active = false;
-    private double powerGain = 0.001; // TODO: tune this gain
+    public static double powerGain = 0.001; // TODO: tune this gain (editable live from Panels)
     public Shooter() {}
     public void init(Hardware hw) {
         this.hw = hw;
